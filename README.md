@@ -43,6 +43,8 @@ To sketch the given drawing with dimensions using Autodesk Fusion 360.
 
 ![Anish's Fusion 360 workspace with the AA profile avatar](assets/anish-fusion-workspace.png)
 
+![Anish's Fusion 360 AA avatar](assets/anish-avatar.png)
+
 ## OUTPUT
 
 ![Anish's Ex. 1.1 Fusion 360 drawing, dated 06-10-2026](assets/ex-1.1-output.png)
