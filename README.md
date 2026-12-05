@@ -20,30 +20,24 @@ To sketch the given drawing with dimensions using Autodesk Fusion 360.
 2. Select the plane for sketching.
 3. Use sketching features such as Line, Circle, Arc, Rectangle, and Polygon to draw the given sketch.
 4. Click **Finish Sketch** when the drawing is complete.
+5. <img width="337" height="523" alt="Fusion 360 sketch tools" src="https://github.com/user-attachments/assets/bb42d930-2344-4f1b-8539-0205c738dac3" />
 
-   <img width="337" height="523" alt="Fusion 360 sketching workspace" src="https://github.com/user-attachments/assets/bb42d930-2344-4f1b-8539-0205c738dac3" />
+6. Use sketch modifying features such as Trim, Mirror, and Move to edit the sketch.
+7. <img width="388" height="696" alt="Fusion 360 modify tools" src="https://github.com/user-attachments/assets/0607ba6a-7c9d-4b06-addd-94df129f05f6" />
 
-5. Use sketch modifying features such as Trim, Mirror, and Move to edit the sketch.
+8. Use **Inspect > Measure** to check the sketch dimensions.
+9. <img width="315" height="507" alt="Fusion 360 measure tools" src="https://github.com/user-attachments/assets/3e6c94ea-008c-48a1-a161-72827df0b190" />
 
-   <img width="388" height="696" alt="Fusion 360 sketch editing workspace" src="https://github.com/user-attachments/assets/0607ba6a-7c9d-4b06-addd-94df129f05f6" />
+10. After completing the sketch, select **Finish Sketch** to exit the sketching environment.
+11. <img width="262" height="81" alt="Fusion 360 Finish Sketch command" src="https://github.com/user-attachments/assets/4efd8ba8-36dc-4a72-b40d-945246d16f45" />
 
-6. Use **Inspect > Measure** to check the sketch dimensions.
-
-   <img width="315" height="507" alt="Fusion 360 measure tool" src="https://github.com/user-attachments/assets/3e6c94ea-008c-48a1-a161-72827df0b190" />
-
-7. After completing the sketch, select **Finish Sketch** to exit the sketching environment.
-
-   <img width="262" height="81" alt="Fusion 360 Finish Sketch command" src="https://github.com/user-attachments/assets/4efd8ba8-36dc-4a72-b40d-945246d16f45" />
-
-8. Switch to the Drawing workspace and prepare the drawing according to the ISO standard.
-
-   <img width="287" height="332" alt="Fusion 360 drawing workspace" src="https://github.com/user-attachments/assets/d08c2ba7-41fb-4154-baa7-e752db3e4b16" />
-
+12. Transfer the completed sketch to the Drawing workspace and prepare the drawing according to the ISO standard.
+13. <img width="287" height="332" alt="Fusion 360 Drawing workspace menu" src="https://github.com/user-attachments/assets/d08c2ba7-41fb-4154-baa7-e752db3e4b16" />
 ## SKETCHES
 
-![Anish's Fusion 360 workspace with the AA profile avatar](assets/anish-fusion-workspace.png)
+![Fusion 360 sketch screenshot with Anish's AA avatar](assets/anish-sketch-avatar.png)
 
-![Anish's Fusion 360 AA avatar](assets/anish-avatar.png)
+![Fusion 360 drawing workspace screenshot with Anish's AA avatar](assets/anish-drawing-avatar.png)
 
 ## OUTPUT
 
