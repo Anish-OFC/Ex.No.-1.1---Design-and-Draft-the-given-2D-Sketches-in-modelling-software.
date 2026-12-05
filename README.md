@@ -41,7 +41,7 @@ To sketch the given drawing with dimensions using Autodesk Fusion 360.
 
 ## SKETCHES
 
-![Given 2D sketch reference](https://user-images.githubusercontent.com/113594316/198208087-87ed794e-5f1c-4583-82e0-f29699dfc305.png)
+![Anish's Fusion 360 workspace with the AA profile avatar](assets/anish-fusion-workspace.png)
 
 ## OUTPUT
 
