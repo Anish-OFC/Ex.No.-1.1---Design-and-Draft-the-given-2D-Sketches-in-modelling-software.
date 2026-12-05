@@ -1,48 +1,41 @@
-# Ex.No.-1.1-Design and Draft the given 2D Sketches in modelling software.
+# Ex.No.-1.1 – Design and Draft the Given 2D Sketches in Modelling Software
+
+<p align="center">
+  <img src="https://avatars.githubusercontent.com/u/326457373?v=4" width="100" alt="Anish's profile picture" />
+</p>
+
+**Name:** Anish  
+**Date:** 06-10-2026
 
 ## AIM
 
-To sketch the given drawing with dimensions using fusion 360 tool.
+To sketch the given drawing with dimensions using Autodesk Fusion 360.
 
 ## REQUIREMENTS
 
-  1. Autodesk fusion 360
-  2. Windows 10
-  3. 16 GB of RAM (integrated graphics recommend 2 GB or more)
-  4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
-  
+1. Autodesk Fusion 360
+2. Windows 10
+3. 16 GB RAM (integrated graphics with 2 GB or more recommended)
+4. Internet connection: 2.5 Mbps download and 500 Kbps upload or faster
+
 ## PROCEDURE
 
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
+1. Open a new file and select the Sketch icon.
+2. Select the plane for sketching.
+3. Use sketch tools such as Line, Circle, Arc, Rectangle, and Polygon to draw the given sketches.
+4. Use sketch editing tools such as Trim, Mirror, and Move to modify the sketch as needed.
+5. Use Inspect > Measure to check the sketch dimensions.
+6. Select Finish Sketch to finalize the sketch.
+7. Switch to the Drawing workspace and prepare the drawing according to the ISO standard.
 
-![image](https://user-images.githubusercontent.com/113594316/198206497-ca83d495-119b-45cd-b43d-8ca3ea7e9544.png)
+## SKETCHES
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198206562-68463016-3f32-4a87-aa5b-7a17dd023b31.png)
-
-5.	Use inspect feature to measure the dimensions of sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198206621-6348e8a3-4bbd-4a1f-96d3-db16fbf933d9.png)
-
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198206639-31c4bdb5-b13e-4106-bcf5-125c294aa03e.png)
-
-7.	After finishing the sketch switch to drawing mode to plot the sketch in ISO standard.
-
-![image](https://user-images.githubusercontent.com/113594316/198206697-2e3ead2b-7d1e-436e-bc36-aa2e73c1e78e.png)
-
-![image](https://user-images.githubusercontent.com/113594316/198206721-8ad45462-2675-4be2-964f-621c8fc4490e.png)
-
-
-## SKETCHS
-![image](https://user-images.githubusercontent.com/113594316/198208087-87ed794e-5f1c-4583-82e0-f29699dfc305.png)
+![Given 2D sketch reference](https://user-images.githubusercontent.com/113594316/198208087-87ed794e-5f1c-4583-82e0-f29699dfc305.png)
 
 ## OUTPUT
 
+![Final Ex. 1.1 drawing by Anish, dated 06-10-2026](assets/ex-1.1-output.png)
 
 ## RESULT
-Thus the given sketch is drawn and drafted using fusion 360 tool.
+
+Thus, the given sketch was drawn and drafted using Autodesk Fusion 360. The completed drawing is arranged according to the ISO standard.
