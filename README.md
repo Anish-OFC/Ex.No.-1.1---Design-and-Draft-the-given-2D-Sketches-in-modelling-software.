@@ -1,9 +1,5 @@
 # Ex.No.-1.1 – Design and Draft the Given 2D Sketches in Modelling Software
 
-<p align="center">
-  <img src="https://avatars.githubusercontent.com/u/326457373?v=4" width="100" alt="Anish's GitHub profile picture" />
-</p>
-
 **Name:** Anish  
 **Date:** 06-10-2026
 
