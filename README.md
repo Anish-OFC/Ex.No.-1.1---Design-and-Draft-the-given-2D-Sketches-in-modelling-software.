@@ -33,6 +33,7 @@ To sketch the given drawing with dimensions using Autodesk Fusion 360.
 
 12. Transfer the completed sketch to the Drawing workspace and prepare the drawing according to the ISO standard.
 13. <img width="287" height="332" alt="Fusion 360 Drawing workspace menu" src="https://github.com/user-attachments/assets/d08c2ba7-41fb-4154-baa7-e752db3e4b16" />
+
 ## SKETCHES
 
 ![Fusion 360 sketch screenshot with Anish's AA avatar](assets/anish-sketch-avatar.png)
