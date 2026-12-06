@@ -1,4 +1,4 @@
-# Ex.No.-1.1 – Design and Draft the Given 2D Sketches in Modelling Software
+# Ex.No.-1.1 – Design and Draft the Given 2D Sketches in Modelling SoftwarE
 
 **Name:** Anish  
 **Date:** 06-10-2026
